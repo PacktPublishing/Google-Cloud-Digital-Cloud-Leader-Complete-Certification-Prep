@@ -1,0 +1,25 @@
+Question,Question Type (multiple-choice or multi-select),Answer Option 1,Answer Option 2,Answer Option 3,Answer Option 4,Answer Option 5,Answer Option 6,Correct Response,Explanation,Knowledge Area
+Which of the following are the current options for paid support in GCP? ,multi-select ,Standard,Enhanced,Premium,Role,Premier,,"A,B, C","GCP provides three options for paid support which are Standard, Enhanced and Premium.   
+
+Basic Support is included with your Google Cloud subscription which cover only Case, phone, and chat support for billing issues only
+
+https://cloud.google.com/support ",
+You are looking for a one stop reference page for GCP support. What Page would you select? (Select One),multiple-choice,Cloud Link,Stackdriver,Support Hub,Google Cloud Platform Status,,,3,"Google provides a page that brings together everything needed around support. Its called the Support Hub
+https://cloud.google.com/support-hub ",
+GCP provides three main compliance resource webpages. What are the they? (Select Three),multi-select,Compliance Offerings,Compiance Reports Manager,GDPR Resource Center,Fedramp,GCP Support Hub,,"1,2,3","GCP provides three main compliance resource webpages
+ 
+Compliance Offerings  - https://cloud.google.com/security/compliance/offerings 
+Compliance Reports Manager - https://cloud.google.com/security/compliance/compliance-reports-manager 
+GDPR Resource Center - https://cloud.google.com/security/gdpr/resource-center 
+
+",
+Which of the following statements describe the GCP Billing Model?  (Select Three),multi-select,Instance is alive for no more than 12 hours,Instance is alive for no more than 24 hours,Discounted Significantly,Can be pre-empted with a 30 second notice,Can be pre-empted with a 30 minute notice,,"2,3,4","Preemptible instances
+Live at most 24 hours
+Can be pre-empted with a 30 second notification via API
+Discounted significantly",
+VM vCPU and memory usage for each of these categories can receive one of the following discounts? (Select Three),multi-select,Sustained use discounts,Committed use discounts,Discounts for Pre-emptible instances,Discounts for military organizations,Extended Use Discount,,"1,2,3","VM vCPU and memory usage for each of these categories can receive discounts
+
+Sustained use discounts
+Committed use discounts
+Discounts for preemptible VM instances",
+All Google Cloud Platform services are associated with a project that is used to? (Select Four),multi-select,Enable Billing,Track Resources,Manage Containers,Manage Permissions,Enable Services and APIs,Notify GCP of Errors,"1,2,4,5","A Project facilitates organization of services and objects and also use this method of segmentation for billing and accounting. Track resource and quota usage, Enable billing, Manage permissions and credentials, enable services and APIs",
